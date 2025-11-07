@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docplanner - Join Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj-wwK5uEIe3LHEzzKZLhqnpZsC-osrDXu3g&s" alt="Docplanner Logo">
+        <h1 class="title">Welcome to Docplanner</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="patients.html">For Patients</a></li>
+                <li><a href="doctors.html">For Doctors</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Join Us Form Section -->
+    <section class="join-form-section">
+        <h1>Join Our Team</h1>
+        <p>Fill out the form below to apply or get more information about joining Docplanner.</p>
+
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="join-form">
+            <div class="form-group">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+                <label for="position">Position of Interest:</label>
+                <select id="position" name="position" required>
+                    <option value="">-- Select a position --</option>
+                    <option value="developer">Developer</option>
+                    <option value="marketing">Marketing</option>
+                    <option value="support">Customer Support</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="cv">Upload Your CV (PDF only):</label>
+                <input type="file" id="cv" name="cv" accept=".pdf">
+            </div>
+
+            <button type="submit" class="submit-button">Submit Application</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Docplanner desgined by Yassine Kalthoum with ❤️. All rights reserved.</p>
+         <div class="social-links">
+                <a href="#">X</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Facebook</a>
+                <a href="#">Truth social</a> 
+            </div>
+    </footer>
+</body>
+</html>
